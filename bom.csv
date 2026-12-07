@@ -1,0 +1,13 @@
+Reference,Component,Value,Quantity
+C1,Film capacitor,2.2uF (225K),1
+C2,Electrolytic capacitor,1000uF,1
+C3,Electrolytic capacitor,470uF,1
+C4,Capacitor,0.1uF,1
+D1-D4,Rectifier diode,1N4007,4
+D5-D6,Zener diode,Unspecified,2
+D7,LED,Unspecified,1
+R1,Resistor,1M,1
+R2-R3,Resistor,20K,2
+R4,Resistor,2.2K,1
+U1,Linear regulator,L7805,1
+J1-J2,Screw terminal,2-pin,2
